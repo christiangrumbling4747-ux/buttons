@@ -1,0 +1,32 @@
+body {
+    font-family: Arial;
+    margin: 20px;
+    background-color: lightgray;
+}
+
+h1 {
+    text-align: center;
+}
+
+.controls {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+select {
+    padding: 5px;
+    font-size: 14px;
+}
+
+#buttonContainer {
+    text-align: center;
+}
+
+button {
+    width: 100px;
+    height: 50px;
+    margin: 5px;
+    font-size: 14px;
+    border: 1px solid black;
+    color: white;
+}

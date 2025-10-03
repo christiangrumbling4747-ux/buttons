@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>10 Random Buttons</title>
+    <link rel="stylesheet" href="buttons.css">
+</head>
+<body>
+    <h1>10 Random Color Buttons</h1>
+    
+    <div class="controls">
+        <label for="colorSelect">Change all buttons to:</label>
+        <select id="colorSelect">
+            <option value="">-- Select Color --</option>
+            <option value="red">Red</option>
+            <option value="green">Green</option>
+            <option value="blue">Blue</option>
+            <option value="random">Random</option>
+            <option value="reset">Reset</option>
+        </select>
+    </div>
+
+    <div id="buttonContainer">
+        
+    </div>
+
+    <script src="buttons.js"></script>
+    <script>
+        makeButtons();
+        
+        document.getElementById('colorSelect').addEventListener('change', changeColors);
+    </script>
+</body>
+</html>
